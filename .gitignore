@@ -1,0 +1,9 @@
+# 中间件安装包上传资源（体积大、含二进制，不入库）
+backend/resources/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/

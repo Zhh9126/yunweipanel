@@ -1,0 +1,43 @@
+sequenceDiagram
+    participant C as 调用方(MonitorCollector/servers.py)
+    participant F as get_metrics_collector()
+    participant E as EBPFMetricsCollector
+    participant PM as EbpfProbeManager
+    participant P as PsutilMetricsCollector
+    participant S as SshMetricsCollector
+
+    C->>F: get_metrics_collector("local")
+    alt is_ebpf_available() && ebpf.enabled
+        F->>E: EBPFMetricsCollector()
+        C->>E: collect()
+        E->>E: is_ebpf_available()? 二次校验
+        alt bcc 不可用 / 被禁
+            E->>P: collect()  整体降级
+            P-->>C: HostMetrics(source=exec)
+        else bcc 可用
+            E->>P: collect() 基础字段(主机/磁盘空间/loadavg)
+            P-->>E: HostMetrics(source=exec)
+            E->>E: m.source="ebpf"
+            par CPU 探针
+                E->>PM: probe_cpu_usage(window)
+                PM-->>E: CpuProbeResult | None
+                Note over E: None→保留 psutil cpu_percent
+            and 内存探针
+                E->>PM: probe_mem_usage()
+                PM-->>E: MemProbeResult | None
+            and syscall 探针(复用)
+                E->>PM: probe_syscall_rate(window)
+                PM-->>E: float | None
+            and 磁盘IO探针(可选)
+                E->>PM: probe_disk_io(window)
+                PM-->>E: DiskIoProbeResult | None
+            end
+            E->>E: 任一成功→ebpf_active=True
+            E-->>C: HostMetrics(source=ebpf)
+        end
+    else 不可用
+        F->>P: PsutilMetricsCollector()
+        C->>P: collect()
+        P-->>C: HostMetrics(source=exec)
+    end
+    Note over C,S: 远程分支(本期不变)：is_remote_ebpf_available? EBPFRemoteMetricsCollector : SshMetricsCollector

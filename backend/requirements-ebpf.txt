@@ -1,0 +1,12 @@
+# eBPF 采集依赖（仅 Linux 采集节点需要，Windows 开发机无需安装）
+#
+# 重要：本运维面板【不会】自动安装以下依赖。请在目标 Linux 主机上手动确认
+# 内核版本与 bcc 兼容性后再安装，避免破坏生产环境。
+#
+# Ubuntu / Debian 示例：
+#   sudo apt-get install -y bpfcc-tools libbpfcc-dev linux-headers-$(uname -r)
+#   pip install bcc
+#
+# 采集逻辑通过 is_ebpf_available() 探测；bcc 不可用或平台非 Linux 时，
+# 自动降级为 psutil（本机）/ SSH shell（远程），不影响监控可用性。
+bcc>=0.28.0

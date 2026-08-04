@@ -1,0 +1,67 @@
+sequenceDiagram
+    participant Loop as _monitor_broadcast_loop
+    participant Fac as get_metrics_collector("local")
+    participant E as EBPFMetricsCollector
+    participant P as PsutilMetricsCollector
+    participant WS as ws/monitor 客户端
+
+    Loop->>Fac: get_metrics_collector("local")
+    alt sys.platform==linux 且 import bcc 成功 且 euid==0 且内核>=4.9
+        Fac-->>Loop: EBPFMetricsCollector
+        Loop->>E: collect()
+        E->>E: _open_bpf() 挂载 sched/block/tcp tracepoint
+        E->>E: _poll() 读 eBPF map + /proc 聚合
+        E-->>Loop: HostMetrics(source="ebpf")
+    else eBPF 不可用
+        Fac-->>Loop: PsutilMetricsCollector
+        Loop->>P: collect()
+        P-->>Loop: HostMetrics(source="exec")
+    end
+    Loop->>WS: send_json({type:"overview", data:[...]})
+
+---
+
+sequenceDiagram
+    participant Loop as _collect_remote_info
+    participant Fac as get_metrics_collector("remote", executor)
+    participant R as EBPFRemoteMetricsCollector
+    participant S as SshMetricsCollector
+    participant EX as RemoteExecutor(SSH)
+
+    Loop->>Fac: get_metrics_collector("remote", executor)
+    Fac->>R: available(executor)? 经 SSH 探测 python3 -c "import bcc" 且 uid==0
+    alt 远程具备 eBPF
+        Fac-->>Loop: EBPFRemoteMetricsCollector
+        Loop->>R: collect(executor)
+        R->>EX: exec_sync("python3 ebpf_collect.py --json")
+        EX-->>R: 远程 eBPF 指标(JSON)
+        R-->>Loop: HostMetrics(source="ebpf")
+    else 远程无 eBPF（不安装）
+        Fac-->>Loop: SshMetricsCollector
+        Loop->>S: collect(executor)
+        S->>EX: exec_sync(_REMOTE_COLLECT_CMD)
+        EX-->>S: KEY=VALUE 文本
+        S-->>Loop: HostMetrics(source="exec")
+    end
+
+---
+
+sequenceDiagram
+    participant FE as 前端 streamChat(util)
+    participant BE as run_chat_stream(SSE)
+    participant LLM as LLM(OpenAI 兼容)
+
+    FE->>BE: POST /chat {message, client_msg_id}
+    BE-->>FE: : ping (每15s 心跳，防空闲断连)
+    BE->>LLM: stream=True
+    loop 每收到 chunk / 每 15s
+        BE-->>FE: data: {"content":"…"}
+        BE-->>FE: : ping (keepalive)
+    end
+    alt 模型生成完毕
+        BE-->>FE: data: {"done":true}
+        FE->>FE: 结束，不重连
+    else 异常断开(无 done / 网络错)
+        FE->>FE: 指数退避重试 [1s,2s,4s,8s…≤30s]，重发同 client_msg_id
+        BE->>BE: 按 client_msg_id 去重用户消息，续生成
+    end

@@ -1,0 +1,73 @@
+sequenceDiagram
+    participant FE as MiddlewaresPage(前端)
+    participant MW as middleware.py(路由)
+    participant SVC as MiddlewareService
+    participant TPL as MiddlewareTemplates
+    participant EX as Executor(目标机)
+    participant SYS as systemd / nohup
+
+    Note over FE,SYS: 【图1】中间件部署 → systemd 自启（含新增路径字段、非 systemd 回退）
+    FE->>MW: POST /api/middleware/deploy (MiddlewareCreate, targets 含 package_path/dependency_package_path/software_path/data_dir)
+    MW->>SVC: deploy(db, payload)
+    loop 每个 target
+        SVC->>SVC: _deploy_one() 解析 package_path / dependency_package_path / software_path / data_dir
+        SVC->>TPL: build_install_script(type, inst, res, prefix, workdir, data_dir) [消费依赖包路径]
+        SVC->>EX: write_file(install.sh) + exec_sync("bash install.sh")
+        alt service 型
+            SVC->>TPL: build_systemd_unit(type, inst, prefix, data_dir)
+            SVC->>EX: write_file(unit) + has_systemd()
+            alt systemd 可用
+                SVC->>SYS: systemctl daemon-reload && systemctl enable --now <unit>
+            else 不可用 (Windows/容器)
+                SVC->>SYS: nohup <exec_start> & （记录告警提示）
+            end
+        end
+        SVC->>SVC: refresh_status() -> 实例 status
+    end
+    SVC-->>MW: List[MiddlewareInstance]
+    MW-->>FE: {code:0, data:[实例]}
+
+    participant WS as WebSocket
+    participant SRV as servers.py:ws_terminal
+    participant SSH as ssh_client.create_ssh_client
+    participant CH as paramiko.Channel
+
+    Note over FE,CH: 【图2】SSH 远程终端 WebSocket
+    FE->>SRV: WS /api/servers/{id}/ws/terminal (xterm+AttachAddon)
+    SRV->>SSH: create_ssh_client(server)
+    alt 连接失败
+        SSH-->>SRV: 抛 SSHConnectionError(root 原因)
+        SRV-->>FE: send_text(JSON {type:"error", message:"SSH 连接失败: <原因>"})  # 不直接 close
+        SRV->>SRV: 关闭 channel/client/ws
+    else 成功
+        SRV->>CH: client.invoke_shell(term="xterm-256color")
+        SRV->>CH: channel.set_keepalive(30)
+        loop 双向转发
+            FE->>SRV: 按键 raw
+            SRV->>CH: channel.send(raw)
+            CH-->>SRV: channel.recv(data)
+            SRV-->>FE: send_text(decode_bytes(data))  # UTF-8
+        end
+    end
+
+    participant MON as Monitor.jsx
+    participant SRV2 as servers.py:_monitor_broadcast_loop
+    participant COL as MonitorCollector
+    participant AG as AgentExecutor
+
+    Note over MON,AG: 【图3】监控采集（Agent 优先，exec/SSH 兜底）
+    MON->>SRV2: WS /api/servers/ws/monitor
+    loop 每 5s 广播
+        SRV2->>SRV2: 遍历 servers
+        alt server.agent_status == running
+            SRV2->>AG: 拉指标 (source=agent)
+            AG-->>SRV2: HostMetrics
+        else 无 Agent
+            SRV2->>COL: collect(server)
+            COL->>EX: exec_sync("top/free/df/uptime/uname")
+            EX-->>COL: 原始文本
+            COL-->>SRV2: HostMetrics (解析)
+        end
+        SRV2-->>MON: {type:"overview", data:[HostMetrics...]}
+    end
+    MON->>MON: 渲染卡片/详情；无数据时空态引导（非永久「等待数据」）

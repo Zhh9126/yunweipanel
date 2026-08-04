@@ -1,0 +1,101 @@
+INFO:migrate_db:数据库迁移完成
+INFO:     Started server process [1736]
+INFO:     Waiting for application startup.
+INFO:backend.smartproxy.discovery:{'instance_count': 3, 'event': 'static_resolver_started', 'level': 'info', 'logger': 'backend.smartproxy.discovery', 'timestamp': '2026-07-31T05:56:14.036828Z'}
+INFO:backend.routes.proxy:{'mode': 'static', 'strategy': 'weighted_round_robin', 'event': 'proxy_agent_initialized', 'level': 'info', 'logger': 'backend.routes.proxy', 'timestamp': '2026-07-31T05:56:14.037154Z'}
+INFO:     Application startup complete.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 27 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53337 - "POST /api/auth/login HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 27 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+INFO:     127.0.0.1:53340 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 27 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53593 - "POST /api/auth/login HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 27 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+INFO:     127.0.0.1:53594 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 139: 你是谁
+INFO:backend.routes.ai:离线回复已持久化到会话 139
+INFO:     127.0.0.1:53595 - "POST /api/ai/sessions/139/chat HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 27 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 27 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:backend.routes.ai:用户消息已持久化到会话 139: 查看系统状态。
+INFO:backend.routes.ai:离线回复已持久化到会话 139
+INFO:     127.0.0.1:51508 - "POST /api/ai/sessions/139/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51509 - "POST /services/import/manual HTTP/1.1" 405 Method Not Allowed
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 27 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:49822 - "POST /api/auth/login HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 27 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+INFO:     127.0.0.1:49823 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 140: 你是谁
+INFO:backend.routes.ai:离线回复已持久化到会话 140
+INFO:     127.0.0.1:49824 - "POST /api/ai/sessions/140/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49825 - "POST /api/services/import/manual HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49826 - "POST /api/services/import/manual/ HTTP/1.1" 405 Method Not Allowed
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:62297 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62298 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 141: 查看系统状态。
+INFO:backend.routes.ai:离线回复已持久化到会话 141
+INFO:     127.0.0.1:62299 - "POST /api/ai/sessions/141/chat HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 141: 一键巡检
+INFO:backend.routes.ai:离线回复已持久化到会话 141
+INFO:     127.0.0.1:62300 - "POST /api/ai/sessions/141/chat HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 141:  查看 系统 状态 
+INFO:backend.routes.ai:离线回复已持久化到会话 141
+INFO:     127.0.0.1:62301 - "POST /api/ai/sessions/141/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "DELETE /api/services/by-name/manual-test-svc HTTP/1.1" 401 Unauthorized
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out

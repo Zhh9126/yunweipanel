@@ -1,0 +1,55 @@
+classDiagram
+    class HostMetrics {
+        +int server_id
+        +float cpu_percent
+        +float mem_percent
+        +float disk_percent
+        +float load_1m
+        +float mem_total_gb
+        +float mem_used_gb
+        +float disk_total_gb
+        +float disk_used_gb
+        +str source
+        +float syscall_rate
+        +bool ebpf_active
+        +float disk_read_bytes_per_s
+        +float disk_write_bytes_per_s
+        +float disk_iops
+        +float disk_io_latency_ms
+        +to_dict() dict
+    }
+    class EbpfProbeManager {
+        +probe_syscall_rate(window) float
+        +probe_cpu_usage(window) CpuProbeResult
+        +probe_mem_usage() MemProbeResult
+        +probe_disk_io(window, dev) DiskIoProbeResult
+    }
+    class CpuProbeResult {
+        +float cpu_percent
+        +list per_cpu
+    }
+    class MemProbeResult {
+        +float mem_percent
+        +float mem_total_gb
+        +float mem_used_gb
+    }
+    class DiskIoProbeResult {
+        +float read_bytes_per_s
+        +float write_bytes_per_s
+        +float iops
+        +float avg_latency_ms
+    }
+    EbpfProbeManager ..> CpuProbeResult : returns
+    EbpfProbeManager ..> MemProbeResult : returns
+    EbpfProbeManager ..> DiskIoProbeResult : returns
+    class MetricsCollector
+    class PsutilMetricsCollector
+    class EBPFMetricsCollector
+    class SshMetricsCollector
+    class EBPFRemoteMetricsCollector
+    MetricsCollector <|-- PsutilMetricsCollector
+    MetricsCollector <|-- EBPFMetricsCollector
+    MetricsCollector <|-- SshMetricsCollector
+    MetricsCollector <|-- EBPFRemoteMetricsCollector
+    EBPFMetricsCollector ..> EbpfProbeManager : uses
+    EBPFMetricsCollector ..> HostMetrics : fills

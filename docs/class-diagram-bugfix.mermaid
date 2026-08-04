@@ -1,0 +1,172 @@
+classDiagram
+    %% ===== 请求体（schemas） =====
+    class DeployTarget {
+        +str host
+        +int ssh_port = 22
+        +str username
+        +str auth_type = "password"
+        +str password
+        +str private_key
+        +str deploy_path
+        +str data_dir
+        +str package_path
+        +str dependency_package_path
+        +str software_path
+        +bool systemd_enabled = true
+        +bool auto_start = true
+    }
+    class MiddlewareCreate {
+        +MiddlewareType type
+        +str name
+        +str version
+        +int port
+        +str data_dir
+        +Dict extra_config
+        +List~DeployTarget~ targets
+    }
+    MiddlewareCreate "1" *-- "1..*" DeployTarget : targets
+
+    %% ===== 编码 / SSH 工具 =====
+    class EncodingUtil {
+        +decode_bytes(data: bytes, enc: str) str
+    }
+    class SSHConnectionError {
+        +str message
+        +Exception cause
+    }
+    class SSHClientFactory {
+        +create_ssh_client(host, port, username, password, private_key, timeout, banner_timeout) SSHClient
+    }
+
+    %% ===== Executor 抽象 =====
+    class Executor {
+        <<abstract>>
+        +exec_sync(cmd, timeout, cwd, use_sudo) dict
+        +exec_async(cmd, timeout, cwd, use_sudo) dict
+        +write_file(path, content) bool
+        +read_file(path) str
+        +has_systemd() bool
+        +is_remote() bool
+    }
+    class LocalExecutor {
+        +has_systemd() bool
+    }
+    class RemoteExecutor {
+        +has_systemd() bool
+    }
+    class AgentExecutor {
+        +exec_sync(cmd, timeout, cwd, use_sudo) dict
+    }
+    Executor <|-- LocalExecutor
+    Executor <|-- RemoteExecutor
+    RemoteExecutor <|-- AgentExecutor
+    RemoteExecutor ..> SSHClientFactory : 复用连接工厂
+    LocalExecutor ..> EncodingUtil : 解码输出
+    RemoteExecutor ..> EncodingUtil : 解码输出
+
+    %% ===== 中间件部署 =====
+    class MiddlewareTemplates {
+        +build_install_script(type, inst, res, prefix, workdir, data_dir) str
+        +build_systemd_unit(type, inst, prefix, data_dir, jdk_home) str
+        +build_runtime_probe(type, prefix) str
+        +unit_name(type, name) str
+        +unit_file_path(type, name) str
+        +install_prefix(type, name) str
+    }
+    class MiddlewareService {
+        +deploy(db, payload) List~MiddlewareInstance~
+        +_deploy_one(db, payload, target, name) MiddlewareInstance
+        +_enable_and_start(executor, unit, prefix) None
+        +start(db, id) MiddlewareInstance
+        +stop(db, id) MiddlewareInstance
+        +refresh_status(db, id) MiddlewareInstance
+    }
+    class MiddlewareInstance {
+        +str type
+        +str name
+        +str version
+        +str install_prefix
+        +str data_dir
+        +str unit_file_path
+        +str resource_path
+        +str package_path
+        +str dependency_package_path
+        +str software_path
+        +str status
+    }
+    MiddlewareService ..> MiddlewareTemplates : 生成脚本/unit
+    MiddlewareService ..> Executor : 执行 shell
+    MiddlewareService ..> DeployTarget : 消费新字段
+
+    %% ===== 监控采集 =====
+    class HostMetrics {
+        +int server_id
+        +str name
+        +str host
+        +str status
+        +float cpu_percent
+        +float mem_percent
+        +float disk_percent
+        +float load_1m
+        +str uptime
+        +str hostname
+        +str kernel
+        +str cpu_model
+        +int cpu_cores
+        +float mem_total_gb
+        +float mem_used_gb
+        +float disk_total_gb
+        +float disk_used_gb
+        +str os
+        +str source
+    }
+    class MonitorCollector {
+        +collect_local() HostMetrics
+        +collect_remote(executor) HostMetrics
+        +collect(server, db) HostMetrics
+    }
+    MonitorCollector ..> Executor : exec/SSH 兜底
+    MonitorCollector ..> HostMetrics : 产出
+
+    %% ===== 后端路由 =====
+    class MiddlewareRouter {
+        +POST /deploy
+        +GET /types
+        +GET /preflight
+    }
+    class ServersRouter {
+        +WS /{server_id}/ws/terminal
+        +WS /ws/monitor
+        +_monitor_broadcast_loop()
+    }
+    class ServicesRouter {
+        +GET /  (列表, 逐条 try/except)
+        +POST /import/path
+        +POST /import/systemd
+    }
+    MiddlewareRouter ..> MiddlewareService
+    ServersRouter ..> SSHClientFactory : ws/terminal
+    ServersRouter ..> MonitorCollector : ws/monitor 兜底
+    ServicesRouter ..> Executor
+
+    %% ===== 前端 =====
+    class DashboardPage {
+        +fetchServices()
+        +StatCard / ServiceGroup
+    }
+    class MiddlewaresPage {
+        +类型下拉只显 label
+        +package/dependency/software/data 字段
+    }
+    class MonitorPage {
+        +ws/monitor 渲染
+        +无数据空态引导
+    }
+    class ServersTerminal {
+        +xterm UTF-8
+        +ws/terminal 重连+错误态
+    }
+    DashboardPage ..> ServicesRouter
+    MiddlewaresPage ..> MiddlewareRouter
+    MonitorPage ..> ServersRouter
+    ServersTerminal ..> ServersRouter

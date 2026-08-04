@@ -1,0 +1,67 @@
+classDiagram
+    class HostMetrics {
+        +int server_id
+        +str name
+        +str host
+        +str status
+        +float cpu_percent
+        +float mem_percent
+        +float disk_percent
+        +float load_1m
+        +str uptime
+        +str hostname
+        +str kernel
+        +str cpu_model
+        +int cpu_cores
+        +float mem_total_gb
+        +float mem_used_gb
+        +float disk_total_gb
+        +float disk_used_gb
+        +str os
+        +str source  %% exec | ebpf | snmp
+        +to_dict() dict
+    }
+
+    class MetricsCollector {
+        <<abstract>>
+        +collect() HostMetrics
+        +available() bool*
+        +get_metrics_collector(scope, executor) MetricsCollector*
+    }
+
+    class PsutilMetricsCollector {
+        +collect() HostMetrics  %% 本机 psutil
+    }
+    class SshMetricsCollector {
+        +collect(executor) HostMetrics  %% 远程 SSH shell
+    }
+    class EBPFMetricsCollector {
+        +collect() HostMetrics  %% 本机 Linux eBPF
+        -_open_bpf()
+        -_poll() dict
+    }
+    class EBPFRemoteMetricsCollector {
+        +collect(executor) HostMetrics  %% 远程 Linux eBPF(best-effort)
+    }
+
+    MetricsCollector <|-- PsutilMetricsCollector
+    MetricsCollector <|-- SshMetricsCollector
+    MetricsCollector <|-- EBPFMetricsCollector
+    MetricsCollector <|-- EBPFRemoteMetricsCollector
+
+    class Executor {
+        <<abstract>>
+        +exec_sync(cmd, timeout) dict
+        +exec_async(cmd, timeout) dict
+    }
+    class LocalExecutor
+    class RemoteExecutor
+
+    Executor <|-- LocalExecutor
+    Executor <|-- RemoteExecutor
+    %% AgentExecutor 已删除
+
+    MetricsCollector ..> HostMetrics : produces
+    SshMetricsCollector ..> RemoteExecutor : uses
+    EBPFRemoteMetricsCollector ..> RemoteExecutor : uses(ssh probe)
+    get_metrics_collector ..> MetricsCollector : factory

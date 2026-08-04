@@ -1,0 +1,1 @@
+[FATAL] 端口 8000 已被进程 9092 (E:\service-panel-main\service-panel-main\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 0.0.0.0 --port 8000) 占用，请停止已有实例后再启动。

@@ -1,0 +1,123 @@
+/**
+ * 智能运维管理系统 — Design Tokens (唯一设计标准源)
+ * 命名前缀: --sp- (Smart Ops)
+ * 映射规范: D:\01【working】\000-【自动化运维工具】\UI_DESIGN_SPEC(1).md
+ * 原则: 全站唯一合法颜色/间距/圆角/阴影/字体的来源，禁止在组件中硬编码。
+ */
+
+:root {
+  /* ===== 颜色体系 Color ===== */
+  --sp-primary: #0D9488;          /* 主品牌色 teal-600 */
+  --sp-primary-hover: #0F766E;    /* 主按钮 hover teal-700 */
+  --sp-primary-light: #CCFBF1;    /* 轻量背景高亮 teal-100 */
+  --sp-primary-bg: #F0FDFA;       /* 极轻背景高亮 teal-50 */
+
+  --sp-sidebar-bg: #1E293B;       /* 左侧深色侧边栏 slate-800 */
+  --sp-sidebar-hover: #334155;    /* 侧边栏菜单项 hover slate-700 */
+  --sp-sidebar-active: #0D9488;   /* 侧边栏激活菜单项背景 */
+  --sp-sidebar-text: #CBD5E1;     /* 侧边栏默认文字/图标 slate-300 */
+  --sp-sidebar-text-muted: #64748B; /* 侧边栏次要文字 slate-500 */
+
+  --sp-page-bg: #F8FAFC;          /* 主内容区背景 slate-50 */
+  --sp-card-bg: #FFFFFF;          /* 卡片/面板/浮层背景 */
+  --sp-input-bg: #FFFFFF;         /* 输入框背景 */
+
+  --sp-text-primary: #0F172A;     /* 主要文字 slate-900 */
+  --sp-text-secondary: #475569;   /* 次要文字 slate-600 */
+  --sp-text-muted: #94A3B8;       /* 弱化文字 slate-400 */
+  --sp-text-on-dark: #F1F5F9;     /* 深色背景上的文字 slate-100 */
+
+  --sp-border-base: #E2E8F0;      /* 默认边框/分隔线 slate-200 */
+  --sp-border-strong: #CBD5E1;    /* 聚焦边框/强调分隔线 slate-300 */
+
+  --sp-success: #059669;          /* 成功 emerald-600 */
+  --sp-success-light: #D1FAE5;    /* 成功提示背景 emerald-100 */
+  --sp-warning: #D97706;          /* 警告 amber-600 */
+  --sp-warning-light: #FEF3C7;    /* 警告提示背景 amber-100 */
+  --sp-error: #DC2626;            /* 错误/危险 red-600 */
+  --sp-error-light: #FEE2E2;      /* 错误提示背景 red-100 */
+  --sp-error-hover: #B91C1C;      /* 危险按钮 hover red-700 */
+  --sp-info: #0D9488;             /* 信息提示（与主色一致） */
+
+  /* ===== 间距体系 Spacing ===== */
+  --sp-space-xs: 4px;
+  --sp-space-sm: 8px;
+  --sp-space-md: 16px;
+  --sp-space-lg: 24px;
+  --sp-space-xl: 32px;
+  --sp-space-xxl: 48px;
+
+  /* ===== 圆角体系 Radius ===== */
+  --sp-radius-sm: 4px;
+  --sp-radius-md: 6px;
+  --sp-radius-lg: 8px;
+  --sp-radius-xl: 12px;
+
+  /* ===== 阴影体系 Shadow ===== */
+  --sp-shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --sp-shadow-modal: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --sp-shadow-sidebar: 2px 0 8px 0 rgb(0 0 0 / 0.15);
+  --sp-shadow-toolbar: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+
+  /* ===== 字体体系 Font ===== */
+  --sp-font-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sp-font-code: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --sp-fs-xs: 12px;
+  --sp-fs-sm: 13px;
+  --sp-fs-base: 14px;
+  --sp-fs-md: 16px;
+  --sp-fs-lg: 18px;
+  --sp-fs-xl: 20px;
+  --sp-fs-xxl: 24px;
+
+  /* ===== 布局尺寸（供三栏布局引用，避免硬编码） ===== */
+  --sp-sidebar-width-expanded: 240px;
+  --sp-sidebar-width-collapsed: 64px;
+  --sp-toolbar-height: 56px;
+  --sp-tabbar-height: 36px;
+  --sp-menu-item-height: 48px;
+  --sp-brand-logo-size: 32px;
+  --sp-icon-btn-size: 32px;
+  --sp-transition-sidebar: 250ms ease-in-out;
+  --sp-transition-fast: 150ms ease-out;
+}
+
+/* ===== 全局基础样式 ===== */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--sp-page-bg);
+  color: var(--sp-text-primary);
+  font-family: var(--sp-font-base);
+  font-size: var(--sp-fs-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+}
+
+svg {
+  /* lucide 等图标默认继承父级文字颜色，禁止单独硬编码 */
+  color: inherit;
+}
+
+a {
+  color: var(--sp-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--sp-primary-hover);
+}

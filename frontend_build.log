@@ -1,0 +1,10 @@
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 2973 modules transformed.
+rendering chunks...
+[31mx[39m Build failed in 33.90s
+[31merror during build:
+[31mEPERM: operation not permitted, mkdir 'E:\service-panel-main\service-panel-main\web-ui\.build_tmp\assets'[31m
+    at async mkdir (node:internal/fs/promises:858:10)
+    at async writeOutputFile (file:///E:/service-panel-main/service-panel-main/web-ui/node_modules/rollup/dist/es/shared/node-entry.js:24073:5)
+    at async Queue.work (file:///E:/service-panel-main/service-panel-main/web-ui/node_modules/rollup/dist/es/shared/node-entry.js:23136:32)[39m

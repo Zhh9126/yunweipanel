@@ -1,0 +1,828 @@
+INFO:migrate_db:数据库迁移完成
+INFO:     Started server process [14632]
+INFO:     Waiting for application startup.
+INFO:backend.smartproxy.discovery:{'instance_count': 3, 'event': 'static_resolver_started', 'level': 'info', 'logger': 'backend.smartproxy.discovery', 'timestamp': '2026-07-30T10:51:27.393985Z'}
+INFO:backend.routes.proxy:{'mode': 'static', 'strategy': 'weighted_round_robin', 'event': 'proxy_agent_initialized', 'level': 'info', 'logger': 'backend.routes.proxy', 'timestamp': '2026-07-30T10:51:27.394187Z'}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53955 - "POST /api/auth/login HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+INFO:     127.0.0.1:53956 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:backend.routes.ai:用户消息已持久化到会话 125: 检查防火墙状态并给出安全建议
+INFO:backend.routes.ai:离线回复已持久化到会话 125
+INFO:     127.0.0.1:53957 - "POST /api/ai/sessions/125/chat HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53960 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53961 - "GET /api/servers HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53962 - "GET /api/services HTTP/1.1" 200 OK
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:     127.0.0.1:56025 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56027 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56028 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 127: 检查防火墙
+INFO:backend.routes.ai:离线回复已持久化到会话 127
+INFO:     127.0.0.1:56029 - "POST /api/ai/sessions/127/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52947 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52948 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 128: 检查防火墙状态并给出安全建议
+INFO:backend.routes.ai:离线回复已持久化到会话 128
+INFO:     127.0.0.1:52949 - "POST /api/ai/sessions/128/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52952 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52953 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52954 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52956 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52957 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 129: 检查防火墙状态并给出安全建议
+INFO:backend.routes.ai:离线回复已持久化到会话 129
+INFO:     127.0.0.1:52958 - "POST /api/ai/sessions/129/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52959 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52960 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52961 - "GET /api/services HTTP/1.1" 200 OK
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:     127.0.0.1:53160 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57283 - "GET /api/auth/sso/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53160 - "GET /vite.svg HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53160 - "POST /api/auth/login HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+INFO:     127.0.0.1:53160 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51234 - "GET /api/auth/check HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:57283 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53160 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51234 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51234 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62821 - "WebSocket /api/servers/ws/monitor" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:51234 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:55056 - "GET /api/backup/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/patrol/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55056 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/ai/settings HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:52338 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55056 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:backend.routes.ai:用户消息已持久化到会话 130: 请开始系统巡检，检查服务器健康状态。
+INFO:backend.routes.ai:离线回复已持久化到会话 130
+INFO:     127.0.0.1:52338 - "POST /api/ai/sessions/130/chat HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:52338 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:backend.routes.ai:用户消息已持久化到会话 130: 请帮我检查当前系统的防火墙状态（ufw 或 iptables），列出已开放的端口，并评估安全隐患。
+INFO:backend.routes.ai:离线回复已持久化到会话 130
+INFO:     127.0.0.1:52338 - "POST /api/ai/sessions/130/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /vite.svg HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:52338 - "GET /api/ai/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/security/bans HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /assets/Settings-CMKi7W5r.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49784 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49784 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57202 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54595 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60154 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59537 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51832 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50591 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61807 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63468 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61452 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54420 - "WebSocket /api/servers/ws/monitor" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:61489 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:54829 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52805 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57290 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54829 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58964 - "WebSocket /api/servers/1/ws/terminal" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:50379 - "GET /api/servers HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:60750 - "WebSocket /api/servers/1/ws/terminal" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:61780 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61780 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61780 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61780 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61844 - "WebSocket /api/servers/ws/monitor" [accepted]
+INFO:     connection open
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:61780 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61780 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:61780 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61780 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62155 - "WebSocket /api/servers/1/ws/terminal" [accepted]
+INFO:     connection open
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+INFO:     127.0.0.1:54829 - "POST /api/servers/1/test HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+INFO:     127.0.0.1:54829 - "GET /api/servers HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+INFO:     127.0.0.1:64767 - "POST /api/servers/1/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "DELETE /api/servers/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58734 - "POST /api/servers HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:58734 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58734 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65408 - "WebSocket /api/servers/1/ws/terminal" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:52260 - "WebSocket /api/servers/ws/monitor" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55391 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58916 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58916 - "GET /vite.svg HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:58916 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58916 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60525 - "WebSocket /api/servers/ws/monitor" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:65497 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51246 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57565 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /vite.svg HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:49884 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57565 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57565 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51246 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58818 - "POST /api/services/scan-host HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56098 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62060 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50922 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64304 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64304 - "POST /api/services/import/systemd HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64304 - "POST /api/services/import/systemd HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59043 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58514 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52672 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64407 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50476 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/middleware/preflight?type=nginx&port=80 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/middleware/preflight?type=redis&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/middleware/preflight?type=redis&name=r&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/middleware/preflight?type=redis&name=re&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/middleware/preflight?type=redis&name=red&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/middleware/preflight?type=redis&name=redi&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /api/middleware/preflight?type=redis&name=redis&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55495 - "GET /api/middleware/preflight?type=redis&name=redis&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55495 - "GET /api/middleware/preflight?server_id=1&type=redis&name=redis&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54333 - "GET /api/middleware/preflight?server_id=1&type=redis&version=6.2.6&name=redis&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54333 - "GET /api/middleware/resources?type=redis&version=6.2.6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54333 - "POST /api/middleware/resources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54333 - "POST /api/middleware/deploy HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:64391 - "GET /api/middleware/preflight?server_id=1&type=redis&version=6.2.6&name=redis1&port=6379 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64391 - "GET /api/middleware/resources?type=redis&version=6.2.6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64391 - "POST /api/middleware/deploy HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64391 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57124 - "GET /api/middleware/2/logs?tail=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50250 - "GET /api/middleware/2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50250 - "GET /api/middleware/2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50250 - "GET /api/middleware/2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50250 - "GET /api/middleware/2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56893 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56893 - "GET /api/middleware/2/logs?tail=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63546 - "GET /api/middleware/preflight?type=nginx&port=80 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49699 - "GET /api/middleware/preflight?type=nginx&port=80 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56785 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50213 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50213 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64615 - "WebSocket /api/servers/1/ws/terminal" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:61074 - "WebSocket /api/servers/1/ws/terminal" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:65149 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /api/patrol/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60049 - "GET /api/backup/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60049 - "GET /api/patrol/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60049 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /api/ports HTTP/1.1" 200 OK
+ERROR:paramiko.transport:Socket exception: 远程主机强迫关闭了一个现有的连接。 (10054)
+INFO:     127.0.0.1:65149 - "GET /api/ports?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59392 - "GET /api/ports?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50321 - "GET /api/ports?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55533 - "GET /api/ports?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55533 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55533 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55533 - "GET /api/middleware HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 663, in _read_timeout
+ERROR:paramiko.transport:    x = self.__socket.recv(128)
+ERROR:paramiko.transport:ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+INFO:     127.0.0.1:55533 - "DELETE /api/middleware/1 HTTP/1.1" 200 OK
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+INFO:     127.0.0.1:55533 - "DELETE /api/middleware/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55533 - "DELETE /api/middleware/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55533 - "DELETE /api/middleware/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55533 - "DELETE /api/middleware/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55533 - "DELETE /api/middleware/1 HTTP/1.1" 404 Not Found
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+E:\service-panel-main\service-panel-main\backend\services\middleware_service.py:729: SAWarning: DELETE statement on table 'middleware_instances' expected to delete 1 row(s); 0 were matched.  Please set confirm_deleted_rows=False within the mapper configuration to prevent this warning.
+  db.commit()
+INFO:     127.0.0.1:55508 - "DELETE /api/middleware/1 HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 663, in _read_timeout
+ERROR:paramiko.transport:    x = self.__socket.recv(128)
+ERROR:paramiko.transport:ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+INFO:     127.0.0.1:57619 - "DELETE /api/middleware/1 HTTP/1.1" 200 OK
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+ERROR:paramiko.transport:    raise EOFError()
+ERROR:paramiko.transport:EOFError
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:paramiko.transport:Exception (client): Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+INFO:     127.0.0.1:58018 - "DELETE /api/middleware/1 HTTP/1.1" 200 OK
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+ERROR:paramiko.transport:    buf = self.packetizer.readline(timeout)
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 395, in readline
+ERROR:paramiko.transport:    buf += self._read_timeout(timeout)
+ERROR:paramiko.transport:           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\packet.py", line 663, in _read_timeout
+ERROR:paramiko.transport:    x = self.__socket.recv(128)
+ERROR:paramiko.transport:ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:During handling of the above exception, another exception occurred:
+ERROR:paramiko.transport:
+ERROR:paramiko.transport:Traceback (most recent call last):
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2029, in run
+ERROR:paramiko.transport:    self._check_banner()
+ERROR:paramiko.transport:    ~~~~~~~~~~~~~~~~~~^^
+ERROR:paramiko.transport:  File "E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+ERROR:paramiko.transport:    raise SSHException(
+ERROR:paramiko.transport:        "Error reading SSH protocol banner" + str(e)
+ERROR:paramiko.transport:    )
+ERROR:paramiko.transport:paramiko.ssh_exception.SSHException: Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ERROR:paramiko.transport:
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Error reading SSH protocol banner[WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+INFO:     127.0.0.1:65477 - "DELETE /api/middleware/1 HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: Authentication failed.
+INFO:     127.0.0.1:58418 - "DELETE /api/middleware/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59950 - "DELETE /api/middleware/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64627 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59950 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64627 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54952 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52503 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65515 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50085 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56773 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63170 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53558 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51698 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62038 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52610 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61357 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61083 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59779 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63533 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53590 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57685 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51365 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62266 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63256 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53732 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59024 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54037 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51589 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51699 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57023 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49556 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52351 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50951 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51423 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59258 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62557 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62037 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59276 - "GET /api/services HTTP/1.1" 200 OK
+INFO:backend.routes.backup:Starting scheduled backup...
+INFO:backend.utils.backup_manager:Backup saved locally to /tmp/sp_backup\service_panel_backup_20260731_095127.zip
+INFO:patrol:服务器巡检完成: zhh 评分=60.0
+INFO:patrol:服务器巡检完成: zhh 评分=60.0

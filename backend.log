@@ -1,0 +1,942 @@
+INFO:migrate_db:数据库迁移完成
+INFO:     Started server process [8252]
+INFO:     Waiting for application startup.
+INFO:backend.agent.discovery:{'instance_count': 3, 'event': 'static_resolver_started', 'level': 'info', 'logger': 'backend.agent.discovery', 'timestamp': '2026-07-28T08:52:12.382873Z'}
+INFO:backend.routes.proxy:{'mode': 'static', 'strategy': 'weighted_round_robin', 'event': 'proxy_agent_initialized', 'level': 'info', 'logger': 'backend.routes.proxy', 'timestamp': '2026-07-28T08:52:12.383099Z'}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62061 - "GET / HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:62061 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62395 - "GET /api/auth/check HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:61513 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62395 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62061 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61513 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62476 - "GET /api/middleware HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54246 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54246 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54246 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62462 - "GET /api/auth/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58761 - "GET /api/servers HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:58761 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62462 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54246 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51584 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51584 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51584 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52655 - "WebSocket /api/servers/1/ws/terminal" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:52301 - "POST /api/servers/1/ai-session HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52301 - "POST /api/servers/ai-session/remote_1_1677565098288/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63882 - "GET /assets/ServerSelector-DOi5VJmZ.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52301 - "GET /assets/Ports-DsiXCCje.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63882 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63882 - "GET /api/ports HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63882 - "GET /api/ports?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60138 - "GET /api/ports?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60138 - "GET /assets/Monitor-inDu7na5.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60138 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60967 - "WebSocket /api/servers/ws/monitor" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53689 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53689 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53689 - "GET /assets/Patrol-CeuwDcc2.js HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53689 - "GET /api/patrol/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53936 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53689 - "GET /assets/BackupManage-CDUKEGHE.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53689 - "GET /api/backup/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53936 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53689 - "GET /assets/AIManage-Br-DDDBa.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53689 - "GET /assets/AIOps-BT6meky_.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53689 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /vite.svg HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53499 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53078 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60091 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53078 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60091 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53078 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53078 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53078 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55253 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50827 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54638 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55253 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50827 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54638 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61496 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61496 - "GET /deploy HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61496 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:61496 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61496 - "GET /api/auth/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61496 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61496 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61496 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61496 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61061 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51655 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54608 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54608 - "GET /deploy HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54608 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58922 - "GET /api/auth/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58080 - "GET /api/servers HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:58922 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58080 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54608 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54608 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58080 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58922 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55044 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61476 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56787 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56787 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56787 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60011 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56787 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56787 - "GET /api/middleware/1/logs?tail=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53675 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60234 - "WebSocket /api/servers/ws/monitor" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:60294 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60294 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:60294 - "GET /api/backup/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60392 - "GET /api/backup/settings?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61265 - "GET /api/patrol/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57617 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52745 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52745 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:53995 - "GET /api/patrol/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49437 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /assets/SecurityTab-BfgDPPX-.js HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:49437 - "GET /api/security/bans HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49437 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /assets/SystemManage-bxxmbSHS.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /assets/Settings-CAthz0Ah.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62651 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64090 - "GET /api/security/bans HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49437 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60102 - "GET /vite.svg HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:50778 - "POST /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50778 - "POST /api/ai/sessions/4/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50778 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:50778 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:50778 - "POST /api/ai/sessions/4/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50778 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:57599 - "POST /api/ai/sessions/4/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57599 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:57599 - "POST /api/ai/sessions/4/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57599 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /vite.svg HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:62656 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /api/security/bans HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /api/ports HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64507 - "GET /api/ports HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /api/ports?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63786 - "GET /api/ports?server_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63786 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63786 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63786 - "GET /api/middleware/preflight HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61628 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64778 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61628 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57896 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56078 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61767 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58849 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:58849 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:60002 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64333 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60002 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60002 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:60740 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:60740 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52997 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63284 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58950 - "GET /api/services HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:56853 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52997 - "GET /api/security/bans HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63284 - "GET /api/ports HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58950 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60740 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56853 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52997 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58950 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56853 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56853 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56853 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56853 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58950 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58950 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56853 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "GET /vite.svg HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+WARNING:auth:Token invalid for path=/api/scripts: 登录已过期，请重新登录, payload={'sub': '1', 'username': 'admin', 'iat': 1785228241.84754, 'last_activity': 1785229610.061044}
+INFO:     127.0.0.1:63134 - "GET /api/scripts HTTP/1.1" 401 Unauthorized
+WARNING:auth:Token invalid for path=/api/services: 登录已过期，请重新登录, payload={'sub': '1', 'username': 'admin', 'iat': 1785228241.84754, 'last_activity': 1785229610.061044}
+INFO:     127.0.0.1:55471 - "GET /api/services HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61512 - "GET /deploy HTTP/1.1" 200 OK
+WARNING:auth:Token invalid for path=/api/ai/system/sessions: 登录已过期，请重新登录, payload={'sub': '1', 'username': 'admin', 'iat': 1785228241.84754, 'last_activity': 1785229610.061044}
+INFO:     127.0.0.1:61512 - "GET /api/ai/system/sessions HTTP/1.1" 401 Unauthorized
+WARNING:auth:Token invalid for path=/api/servers: 登录已过期，请重新登录, payload={'sub': '1', 'username': 'admin', 'iat': 1785228241.84754, 'last_activity': 1785229610.061044}
+INFO:     127.0.0.1:49622 - "GET /api/servers HTTP/1.1" 401 Unauthorized
+WARNING:auth:Token invalid for path=/api/auth/check: 登录已过期，请重新登录, payload={'sub': '1', 'username': 'admin', 'iat': 1785228241.84754, 'last_activity': 1785229610.061044}
+INFO:     127.0.0.1:59829 - "GET /api/auth/check HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61512 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49622 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49622 - "GET /api/auth/sso/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49622 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49622 - "GET /api/auth/sso/config HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:52221 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:53986 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:64807 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:56271 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:56271 - "GET /api/auth/captcha HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54233 - "GET /api/auth/captcha HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53983 - "GET /api/auth/captcha HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54687 - "GET /api/auth/captcha HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56550 - "GET /api/auth/captcha HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54233 - "GET /api/auth/captcha HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53983 - "GET /api/auth/captcha HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58496 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:56271 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58496 - "GET /api/auth/sso/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56271 - "GET /vite.svg HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:57117 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:50219 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60920 - "GET /api/auth/sso/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50219 - "GET /vite.svg HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:50339 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:57139 - "POST /api/auth/login HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:53567 - "POST /api/auth/login HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:53568 - "POST /api/auth/login HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:53569 - "POST /api/auth/login HTTP/1.1" 422 Unprocessable Content
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:55488 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49856 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:59055 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:59056 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:59810 - "GET /assets/index-BCIvHxCe.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65350 - "GET /assets/vendor-tPx4MMyy.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63083 - "GET /assets/icons-aN57qSVe.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64020 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:63083 - "GET /api/auth/sso/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65350 - "GET /vite.svg HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:60368 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:61119 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:59637 - "POST /api/auth/login HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:55718 - "GET /api/ai/settings HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55451 - "PUT /api/ai/settings HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:55452 - "PUT /api/ai/settings HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:55453 - "GET /api/patrol/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55454 - "POST /api/services/scan-host HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:55455 - "GET /api/backup/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55456 - "POST /api/backup/settings HTTP/1.1" 422 Unprocessable Content
+ERROR:backend.routes.backup:Backup failed: No backup destination enabled.
+INFO:     127.0.0.1:55457 - "POST /api/backup/run HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:55458 - "POST /api/backup/settings HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:55459 - "GET /api/backup/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55460 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55461 - "GET /api/middleware/types HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\fastapi\openapi\utils.py:303: UserWarning: Duplicate Operation ID ai_execute_deploy_api_deploy_ai_execute_get for function ai_execute_deploy at E:\service-panel-main\service-panel-main\backend\routes\deployments.py
+  warnings.warn(message, stacklevel=1)
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\fastapi\openapi\utils.py:303: UserWarning: Duplicate Operation ID proxy_forward_api_proxy_forward__path__get for function proxy_forward at E:\service-panel-main\service-panel-main\backend\routes\proxy.py
+  warnings.warn(message, stacklevel=1)
+INFO:     127.0.0.1:54977 - "GET /openapi.json HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:     127.0.0.1:59478 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56450 - "GET /api/ai/settings HTTP/1.1" 401 Unauthorized
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.150: timed out
+INFO:migrate_db:数据库迁移完成
+INFO:     Started server process [13872]
+INFO:     Waiting for application startup.
+INFO:backend.agent.discovery:{'instance_count': 3, 'event': 'static_resolver_started', 'level': 'info', 'logger': 'backend.agent.discovery', 'timestamp': '2026-07-30T01:35:25.772544Z'}
+INFO:backend.routes.proxy:{'mode': 'static', 'strategy': 'weighted_round_robin', 'event': 'proxy_agent_initialized', 'level': 'info', 'logger': 'backend.routes.proxy', 'timestamp': '2026-07-30T01:35:25.772703Z'}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:51633 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64095 - "GET / HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:64095 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:49734 - "GET /api/auth/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57259 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60366 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55260 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55241 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:60557 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:65191 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:49805 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:migrate_db:数据库迁移完成
+INFO:     Started server process [15080]
+INFO:     Waiting for application startup.
+INFO:backend.agent.discovery:{'instance_count': 3, 'event': 'static_resolver_started', 'level': 'info', 'logger': 'backend.agent.discovery', 'timestamp': '2026-07-30T01:36:39.690140Z'}
+INFO:backend.routes.proxy:{'mode': 'static', 'strategy': 'weighted_round_robin', 'event': 'proxy_agent_initialized', 'level': 'info', 'logger': 'backend.routes.proxy', 'timestamp': '2026-07-30T01:36:39.690306Z'}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:55748 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:54688 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:58310 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:52784 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:50751 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:migrate_db:数据库迁移完成
+INFO:     Started server process [9032]
+INFO:     Waiting for application startup.
+INFO:backend.agent.discovery:{'instance_count': 3, 'event': 'static_resolver_started', 'level': 'info', 'logger': 'backend.agent.discovery', 'timestamp': '2026-07-30T01:38:21.494943Z'}
+INFO:backend.routes.proxy:{'mode': 'static', 'strategy': 'weighted_round_robin', 'event': 'proxy_agent_initialized', 'level': 'info', 'logger': 'backend.routes.proxy', 'timestamp': '2026-07-30T01:38:21.495337Z'}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:54882 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:migrate_db:数据库迁移完成
+INFO:     Started server process [16204]
+INFO:     Waiting for application startup.
+INFO:backend.agent.discovery:{'instance_count': 3, 'event': 'static_resolver_started', 'level': 'info', 'logger': 'backend.agent.discovery', 'timestamp': '2026-07-30T01:39:29.538092Z'}
+INFO:backend.routes.proxy:{'mode': 'static', 'strategy': 'weighted_round_robin', 'event': 'proxy_agent_initialized', 'level': 'info', 'logger': 'backend.routes.proxy', 'timestamp': '2026-07-30T01:39:29.538417Z'}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:59720 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:55820 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:54620 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:60859 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60860 - "POST /api/services/scan-host HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60861 - "GET /api/servers/1/metrics HTTP/1.1" 404 Not Found
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:60862 - "GET /api/monitor/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60863 - "GET /api/servers/1/monitor HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61371 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:55207 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:50718 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58233 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58233 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:51005 - "GET /api/auth/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51570 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61222 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60807 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55261 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55261 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55261 - "GET /api/ai/system/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61222 - "GET /api/auth/check HTTP/1.1" 200 OK
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+E:\service-panel-main\service-panel-main\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 19 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+INFO:     127.0.0.1:60807 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58233 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /api/system/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51570 - "GET /vite.svg HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:51570 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51570 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /api/servers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51570 - "GET /api/middleware HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /api/scripts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58233 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51570 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /api/services HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51570 - "GET /vite.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58233 - "GET /api/system/settings HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:58402 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:61531 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:63206 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out
+INFO:     127.0.0.1:56447 - "GET /api/services HTTP/1.1" 200 OK
+ERROR:backend.utils.executor:SSH 连接失败 192.168.220.156: timed out

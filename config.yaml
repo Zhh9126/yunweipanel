@@ -1,0 +1,76 @@
+app:
+  name: "智能运维管理系统"
+  version: "1.0.0"
+  port: 8000
+  host: "0.0.0.0"
+  
+database:
+  url: "sqlite:///./service_panel.db"
+
+storage:
+  packages_dir: "./packages"
+  workspace_dir: "/opt/workspace"
+  deploy_root: "/opt/services"
+
+system:
+  # 'systemd' for linux, 'subprocess' for windows/testing
+  process_manager: "systemd"
+
+proxy_agent:
+  discovery:
+    mode: "static"
+    static:
+      instances:
+        - host: "127.0.0.1"
+          port: 9001
+          weight: 5
+        - host: "127.0.0.1"
+          port: 9002
+          weight: 3
+        - host: "127.0.0.1"
+          port: 9003
+          weight: 2
+    nacos:
+      server_addresses: "127.0.0.1:8848"
+      namespace: ""
+      group: "DEFAULT_GROUP"
+      service_name: "backend-service"
+      username: "nacos"
+      password: "nacos"
+      cluster_name: "DEFAULT"
+  load_balancer:
+    strategy: "weighted_round_robin"
+  proxy:
+    connect_timeout: 5.0
+    read_timeout: 30.0
+    max_retries: 3
+    max_connections: 100
+    max_keepalive_connections: 20
+    keepalive_expiry: 30.0
+  circuit_breaker:
+    failure_threshold: 5
+    recovery_timeout: 30
+    half_open_max_requests: 1
+  logging:
+    level: "INFO"
+    json_format: true
+  metrics:
+    enabled: true
+    path: "/metrics"
+
+agent_deploy:
+  default_port: 9600
+  install_dir: "/opt/smartproxy-agent"
+  center_url: "http://localhost:8000"
+  auto_deploy_on_add: true
+
+ebpf:
+  # 是否启用 eBPF 内核态采集（CPU/内存/磁盘 I/O/syscall）。默认开启。
+  # 仅 Linux + 已安装 bcc + root 时生效；非 Linux / 无 bcc 自动降级 psutil，
+  # 关闭后将完全回退 psutil（含本机与远程），便于问题排查与性能回退。
+  # 绝不自动安装 bcc，请参考 docs/ebpf_full_metrics.md 在目标机手动准备环境。
+  enabled: true
+  # 远程主机（经 SSH 在目标机运行 eBPF）独立开关。
+  # 缺省（注释掉）时继承上方 enabled；设为 false 可让远程单独回退纯 SSH/shell，
+  # 便于问题隔离，且不影响本机 eBPF 采集。
+  # remote_enabled: true
