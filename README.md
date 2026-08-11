@@ -102,8 +102,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/your-username/service-panel.git
-cd service-panel
+git clone https://github.com/Zhh9126/yunweipanel.git
+cd yunweipanel
 
 # 安装 Python 依赖
 pip install -r requirements.txt
@@ -216,4 +216,3 @@ service-panel/
 
 [开源协议 - MIT](LICENSE)
 
-Copyright © 2024 wangyingjian
